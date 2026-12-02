@@ -1,9 +1,14 @@
 MODULE  = windows.storage.dll
-IMPORTS = shell32 combase
+IMPORTS = shell32 combase shlwapi
 
 SOURCES = \
 	async.c \
 	async_private.idl \
 	classes.idl \
+	fileio.c \
+	fileio.idl \
+	storagefile.c \
+	storagefolder.c \
+	storagefile.rc \
 	main.c \
 	streams.c
